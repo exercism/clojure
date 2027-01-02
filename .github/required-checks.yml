@@ -8,4 +8,5 @@ checks:
   - Tests
   - configlet / configlet
   - i18n / completeness
+  - test-runner / test-runner
   - Validate required checks
